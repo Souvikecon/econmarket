@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-23T17:58:41+00:00",
+  "generated_at": "2026-11-30T19:01:34+00:00",
   "reviewed_at": "2026-06-15",
-  "total_candidates": 46,
+  "total_candidates": 47,
   "summaries_available": 29,
   "stale_summaries": [
     "Alexander Sawyer",
@@ -70,12 +70,37 @@
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "profile_url": "https://chrishyland.github.io/",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "research_topics": [
         "Macro-finance",
         "International macro"
+      ],
+      "placement_status": "pending",
+      "placement_types": [
+        "Not announced"
+      ],
+      "placement_destination": ""
+    },
+    {
+      "id": "a9ceeee99383",
+      "name": "Dimin Liu",
+      "institution": "University of Oxford",
+      "country": "UK",
+      "rank": 2,
+      "fields": [
+        "Macroeconomics"
+      ],
+      "paper_title": "Investment Project Delays in Production Networks: Propagation and Implications",
+      "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
+      "profile_url": "https://sites.google.com/view/diminliu/home",
+      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
+      "last_verified": "2026-11-30",
+      "abstract_summary": "",
+      "abstract_source_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
+      "research_topics": [
+        "Other macroeconomics"
       ],
       "placement_status": "pending",
       "placement_types": [
@@ -198,7 +223,7 @@
       "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "profile_url": "https://www.economics.ox.ac.uk/job-opportunities",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "research_topics": [
@@ -469,12 +494,12 @@
         "Macroeconomics"
       ],
       "paper_title": "Download Job Market Paper here",
-      "paper_url": "https://drive.google.com/drive/folders/1DvsE96xQksCKDtI16DGzkC9YRf-pH7od",
+      "paper_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/fabrizio-ardiles/about-me",
       "source_url": "https://www.nottingham.ac.uk/economics/people/job-market-candidates.aspx",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
-      "abstract_source_url": "https://drive.google.com/drive/folders/1DvsE96xQksCKDtI16DGzkC9YRf-pH7od",
+      "abstract_source_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "research_topics": [
         "Monetary economics"
       ],
@@ -500,7 +525,7 @@
       "paper_url": "http://abharadwaj.com/papers/Uncertainty, Disagreement and the Idiosyncratic Volatility Puzzle.pdf",
       "profile_url": "http://abharadwaj.com",
       "source_url": "https://econ.berkeley.edu/graduate/placement/job-market-candidates-phd",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "http://abharadwaj.com/papers/Uncertainty, Disagreement and the Idiosyncratic Volatility Puzzle.pdf",
       "research_topics": [
@@ -527,7 +552,7 @@
       "paper_url": "https://aauclert.people.stanford.edu/policy",
       "profile_url": "https://aauclert.people.stanford.edu/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://aauclert.people.stanford.edu/policy",
       "research_topics": [
@@ -555,7 +580,7 @@
       "paper_url": "https://calvinhe.com/uploads/jmp.pdf",
       "profile_url": "https://calvinhe.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://calvinhe.com/uploads/jmp.pdf",
       "research_topics": [
@@ -584,7 +609,7 @@
       "paper_url": "https://www.emmanuellakyeimanu.com/jmp.pdf",
       "profile_url": "https://www.emmanuellakyeimanu.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://www.emmanuellakyeimanu.com/jmp.pdf",
       "research_topics": [
@@ -611,7 +636,7 @@
       "paper_url": "https://ssrn.com/abstract=7644181",
       "profile_url": "https://www.rafaelberriel.com",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://ssrn.com/abstract=7644181",
       "research_topics": [
@@ -638,7 +663,7 @@
       "paper_url": "https://reikolaski.com/drafts/Idea_Rents.pdf",
       "profile_url": "https://reikolaski.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://reikolaski.com/drafts/Idea_Rents.pdf",
       "research_topics": [
@@ -664,7 +689,7 @@
       "paper_url": "https://drive.google.com/file/d/15HIPLEiWGHyf5vNDy8QJDasAayACy1kp/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/shelbybuckman",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://drive.google.com/file/d/15HIPLEiWGHyf5vNDy8QJDasAayACy1kp/view?usp=sharing",
       "research_topics": [
@@ -716,7 +741,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP-4.pdf",
       "profile_url": "https://www.eshaanpatel.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP-4.pdf",
       "research_topics": [
@@ -744,7 +769,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/11/JMP_JM.pdf",
       "profile_url": "https://johnzijianma.github.io/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/11/JMP_JM.pdf",
       "research_topics": [
@@ -771,7 +796,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Hanson_November.pdf",
       "profile_url": "https://sites.google.com/view/madeline-hanson?usp=sharing",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Hanson_November.pdf",
       "research_topics": [
@@ -799,7 +824,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
       "profile_url": "https://econ.columbia.edu/e/pablo-de-llanos/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
       "research_topics": [
@@ -826,7 +851,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/pacheco_priced_out.pdf",
       "profile_url": "https://rcpacheco.com",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/pacheco_priced_out.pdf",
       "research_topics": [
@@ -852,7 +877,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Jugulum.pdf",
       "profile_url": "https://www.sanhithajugulum.com/#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Jugulum.pdf",
       "research_topics": [
@@ -877,12 +902,12 @@
         "Economic History .et_pb_text"
       ],
       "paper_title": "Managerial Experience, Firm Size, and Economic Development: Evidence from the Collapse of the Japanese Empire",
-      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Job-Market-Paper-Shizuka-Inoue.pdf",
+      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "profile_url": "https://shizukainoue.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "",
-      "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Job-Market-Paper-Shizuka-Inoue.pdf",
+      "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "research_topics": [
         "International macro",
         "Growth and innovation"
@@ -907,7 +932,7 @@
       "paper_url": "https://drive.google.com/file/d/1AJmEFjQ_e4qCzwqdKxvujMzF3pEO7gXr/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/hannahrhodenhiser",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "Quantifies large-scale payments for forest conservation in a general-equilibrium model of household land use. Economy-wide price responses weaken the effectiveness found in small experiments, while alternative targeting can improve both conservation outcomes and distributional effects.",
       "abstract_source_url": "https://drive.google.com/file/d/1AJmEFjQ_e4qCzwqdKxvujMzF3pEO7gXr/view?usp=sharing",
       "research_topics": [
@@ -934,7 +959,7 @@
       "paper_url": "https://gzx0321.github.io/files/The_Macro_Impact_of_the_Debt_Inflation_Channel_on_Investment%20(1).pdf",
       "profile_url": "https://gzx0321.github.io/",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-11-30",
       "abstract_summary": "Measures how unexpected inflation reduces firms' real debt burdens and stimulates investment. Micro evidence and a heterogeneous-firm model show that this debt-inflation channel can materially strengthen aggregate investment responses, especially when nominal leverage is high.",
       "abstract_source_url": "https://gzx0321.github.io/files/The_Macro_Impact_of_the_Debt_Inflation_Channel_on_Investment%20(1).pdf",
       "research_topics": [

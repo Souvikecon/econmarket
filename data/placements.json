@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-23T17:58:41+00:00",
+  "generated_at": "2026-11-30T19:01:34+00:00",
   "reviewed_at": "2026-06-15",
-  "total_candidates": 46,
+  "total_candidates": 47,
   "confirmed_count": 25,
-  "pending_count": 21,
+  "pending_count": 22,
   "stale_overrides": [
     "Alexander Sawyer",
     "Anders Yding",
@@ -54,6 +54,24 @@
       ],
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "profile_url": "https://chrishyland.github.io/",
+      "status": "pending",
+      "destination": "",
+      "position": "",
+      "timing": "",
+      "source_url": "",
+      "source_label": ""
+    },
+    {
+      "candidate_id": "a9ceeee99383",
+      "name": "Dimin Liu",
+      "institution": "University of Oxford",
+      "country": "UK",
+      "rank": 2,
+      "fields": [
+        "Macroeconomics"
+      ],
+      "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
+      "profile_url": "https://sites.google.com/view/diminliu/home",
       "status": "pending",
       "destination": "",
       "position": "",
@@ -331,7 +349,7 @@
         "Monetary Economics",
         "Macroeconomics"
       ],
-      "paper_url": "https://drive.google.com/drive/folders/1DvsE96xQksCKDtI16DGzkC9YRf-pH7od",
+      "paper_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/fabrizio-ardiles/about-me",
       "status": "pending",
       "destination": "",
@@ -622,7 +640,7 @@
         "International Trade",
         "Economic History .et_pb_text"
       ],
-      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Job-Market-Paper-Shizuka-Inoue.pdf",
+      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "profile_url": "https://shizukainoue.com#new_tab",
       "status": "pending",
       "destination": "",
