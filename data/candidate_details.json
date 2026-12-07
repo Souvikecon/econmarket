@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-11-30T19:01:34+00:00",
+  "generated_at": "2026-12-07T19:07:00+00:00",
   "reviewed_at": "2026-06-15",
-  "total_candidates": 47,
-  "summaries_available": 29,
+  "total_candidates": 38,
+  "summaries_available": 20,
   "stale_summaries": [
     "Alexander Sawyer",
     "Alfredo Mendoza-Fernandez",
     "Anders Yding",
+    "Chenchuan Shi",
     "Cindy Chung",
     "Emily Martell",
     "Finn Schüle",
@@ -21,40 +22,23 @@
     "Lidia Smitkova",
     "Linchuan Xu",
     "Luigi Falasconi",
+    "Lukas Boehnert",
     "Lukas Wiedemann",
     "Marcelo Sena",
+    "Marco Garofalo",
     "Marta Guasch Rusiñol",
+    "Max Marczinek",
     "Mohamad Adhami",
+    "Sarah Duffy",
     "Sitong Ding",
     "Stephan Hobler",
-    "Yuhao Qian"
+    "Timothy Hunt",
+    "Tobias Kawalec",
+    "Yakup Kutsal Koca",
+    "Yuhao Qian",
+    "Zili Yang"
   ],
   "candidates": [
-    {
-      "id": "87a8c2d73818",
-      "name": "Chenchuan Shi",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_title": "Knowledge Generality, Competition and Growth",
-      "paper_url": "https://drive.google.com/file/d/1dhclF5TeHFRA-xLKJ--hxeChm86YZBit/view",
-      "profile_url": "https://www.economics.ox.ac.uk/people/chenchuan-shi",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Analyzes firms' choices between broadly applicable and firm-specific knowledge. An endogenous growth model and patent evidence show how competition affects innovation strategy, knowledge diffusion, market leadership, and aggregate growth.",
-      "abstract_source_url": "https://drive.google.com/file/d/1dhclF5TeHFRA-xLKJ--hxeChm86YZBit/view",
-      "research_topics": [
-        "Growth and innovation"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "University / research"
-      ],
-      "placement_destination": "Stockholm School of Economics"
-    },
     {
       "id": "84501e34d18b",
       "name": "Christopher Hyland",
@@ -70,7 +54,7 @@
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "profile_url": "https://chrishyland.github.io/",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "research_topics": [
@@ -96,7 +80,7 @@
       "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "profile_url": "https://sites.google.com/view/diminliu/home",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "research_topics": [
@@ -223,7 +207,7 @@
       "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "profile_url": "https://www.economics.ox.ac.uk/job-opportunities",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "research_topics": [
@@ -264,89 +248,6 @@
       "placement_destination": ""
     },
     {
-      "id": "41b936b4b005",
-      "name": "Lukas Boehnert",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "International Macroeconomics",
-        "Economic Growth",
-        "Macroeconomics"
-      ],
-      "paper_title": "The Regional Specialization Trade-off",
-      "paper_url": "https://lukasboehnert.github.io/JMP_LBoehnert.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/lukas-boehnert",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Explains why historically specialized US regions later experienced slower growth. A regional model balances productivity gains from agglomeration against greater exposure to industry shocks, showing how diversification can improve resilience and welfare.",
-      "abstract_source_url": "https://lukasboehnert.github.io/JMP_LBoehnert.pdf",
-      "research_topics": [
-        "International macro",
-        "Growth and innovation"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "Central bank"
-      ],
-      "placement_destination": "Bank of Portugal"
-    },
-    {
-      "id": "6b9640b83174",
-      "name": "Marco Garofalo",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_title": "Greenback? Sustainable Investing and the International Transmission of Monetary Policy",
-      "paper_url": "https://drive.google.com/file/d/1wYNfkmOwt01BJ0yia7U7anDtQGsyH_x_/view?usp=sharing",
-      "profile_url": "https://www.economics.ox.ac.uk/people/marco-garofalo",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Documents that US monetary tightening affects high-emission foreign firms more strongly than greener firms. A model of global sustainable investors connects transition-risk exposure to differences in investment, borrowing costs, equity prices, and cross-border capital flows.",
-      "abstract_source_url": "https://drive.google.com/file/d/1wYNfkmOwt01BJ0yia7U7anDtQGsyH_x_/view?usp=sharing",
-      "research_topics": [
-        "Monetary economics",
-        "Macro-finance",
-        "International macro"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "University / research"
-      ],
-      "placement_destination": "Maastricht University"
-    },
-    {
-      "id": "2926ce41b63c",
-      "name": "Max Marczinek",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_title": "Labour Scarcity and Productivity: Insights from the Last Nordic Plague",
-      "paper_url": "https://maxmarczinek.github.io/mywebsite/JMP_uptodate.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/max-marczinek",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Uses the eighteenth-century Nordic plague as a natural experiment to estimate how labor scarcity changes production. Affected regions shifted toward capital-intensive exports and experienced persistent productivity and trade gains long after population recovered.",
-      "abstract_source_url": "https://maxmarczinek.github.io/mywebsite/JMP_uptodate.pdf",
-      "research_topics": [
-        "Monetary economics",
-        "Labor macro",
-        "International macro",
-        "Growth and innovation"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "University / research"
-      ],
-      "placement_destination": "University of Oslo"
-    },
-    {
       "id": "b6463bd1523e",
       "name": "Rustam Jamilov",
       "institution": "University of Oxford",
@@ -372,33 +273,6 @@
         "Not announced"
       ],
       "placement_destination": ""
-    },
-    {
-      "id": "9d33ad76d598",
-      "name": "Sarah Duffy",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_title": "Climate Change, Adaptation, and Sovereign Risk",
-      "paper_url": "https://sarahwduffy.github.io/JMP.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/sarah-duffy",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Develops a sovereign-default model in which climate disasters, borrowing costs, and adaptation reinforce one another. New cross-country measures support an adaptation trap: high default risk restricts investment in resilience, increasing future disaster losses and financing costs.",
-      "abstract_source_url": "https://sarahwduffy.github.io/JMP.pdf",
-      "research_topics": [
-        "Macro-finance",
-        "International macro",
-        "Environmental macro"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "Central bank"
-      ],
-      "placement_destination": "European Central Bank"
     },
     {
       "id": "9a3c41265863",
@@ -429,61 +303,6 @@
       "placement_destination": "Bilkent University, Department of Economics"
     },
     {
-      "id": "ef4d0aad8569",
-      "name": "Timothy Hunt",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_title": "Sharing the caring? Dynamic interaction between siblings in the provision of care to parents",
-      "paper_url": "https://timothywhunt.github.io/files/Hunt_Caring_2025.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/timothy-hunt",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Estimates a dynamic game of siblings' work, location, and elder-care choices. Strategic substitution, particularly by sons expecting sisters to provide care, amplifies gender differences in unpaid caregiving beyond differences explained by wages alone.",
-      "abstract_source_url": "https://timothywhunt.github.io/files/Hunt_Caring_2025.pdf",
-      "research_topics": [
-        "Monetary economics",
-        "Labor macro"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "Central bank"
-      ],
-      "placement_destination": "Banco de España"
-    },
-    {
-      "id": "251387753fc2",
-      "name": "Tobias Kawalec",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_title": "Debt Indexation, Determinacy, and Inflation",
-      "paper_url": "https://tobiaskawalec.com/files/DIDI.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/tobias-kawalec",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Shows that inflation-indexed government debt can amplify the inflation response to deficit shocks when future fiscal backing is weak. A heterogeneous-agent model explains how debt valuation links fiscal policy, household heterogeneity, and price-level dynamics.",
-      "abstract_source_url": "https://tobiaskawalec.com/files/DIDI.pdf",
-      "research_topics": [
-        "Monetary economics",
-        "Macro-finance",
-        "Public and fiscal"
-      ],
-      "placement_status": "confirmed",
-      "placement_types": [
-        "University / research"
-      ],
-      "placement_destination": "University of Vienna, Department of Economics"
-    },
-    {
       "id": "05728c21aa67",
       "name": "Fabrizio Ardiles Decker",
       "institution": "University of Nottingham",
@@ -497,7 +316,7 @@
       "paper_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/fabrizio-ardiles/about-me",
       "source_url": "https://www.nottingham.ac.uk/economics/people/job-market-candidates.aspx",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "research_topics": [
@@ -525,7 +344,7 @@
       "paper_url": "http://abharadwaj.com/papers/Uncertainty, Disagreement and the Idiosyncratic Volatility Puzzle.pdf",
       "profile_url": "http://abharadwaj.com",
       "source_url": "https://econ.berkeley.edu/graduate/placement/job-market-candidates-phd",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "http://abharadwaj.com/papers/Uncertainty, Disagreement and the Idiosyncratic Volatility Puzzle.pdf",
       "research_topics": [
@@ -552,7 +371,7 @@
       "paper_url": "https://aauclert.people.stanford.edu/policy",
       "profile_url": "https://aauclert.people.stanford.edu/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://aauclert.people.stanford.edu/policy",
       "research_topics": [
@@ -580,7 +399,7 @@
       "paper_url": "https://calvinhe.com/uploads/jmp.pdf",
       "profile_url": "https://calvinhe.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://calvinhe.com/uploads/jmp.pdf",
       "research_topics": [
@@ -609,7 +428,7 @@
       "paper_url": "https://www.emmanuellakyeimanu.com/jmp.pdf",
       "profile_url": "https://www.emmanuellakyeimanu.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://www.emmanuellakyeimanu.com/jmp.pdf",
       "research_topics": [
@@ -636,7 +455,7 @@
       "paper_url": "https://ssrn.com/abstract=7644181",
       "profile_url": "https://www.rafaelberriel.com",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://ssrn.com/abstract=7644181",
       "research_topics": [
@@ -663,7 +482,7 @@
       "paper_url": "https://reikolaski.com/drafts/Idea_Rents.pdf",
       "profile_url": "https://reikolaski.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://reikolaski.com/drafts/Idea_Rents.pdf",
       "research_topics": [
@@ -689,7 +508,7 @@
       "paper_url": "https://drive.google.com/file/d/15HIPLEiWGHyf5vNDy8QJDasAayACy1kp/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/shelbybuckman",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://drive.google.com/file/d/15HIPLEiWGHyf5vNDy8QJDasAayACy1kp/view?usp=sharing",
       "research_topics": [
@@ -714,7 +533,7 @@
       "paper_url": "https://jwbchang.github.io/jinwookbchang/JinWookChang_JMP.pdf",
       "profile_url": "https://economics.yale.edu/people/jin-wook-chang",
       "source_url": "https://economics.yale.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-07",
       "abstract_summary": "Develops a collateralized-debt network model in which lenders can default after reusing collateral. Endogenous asset prices, leverage, and counterparties reveal policy trade-offs: reducing counterparty concerns can change network formation in ways that increase systemic risk.",
       "abstract_source_url": "https://jwbchang.github.io/jinwookbchang/JinWookChang_JMP.pdf",
       "research_topics": [
@@ -741,7 +560,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP-4.pdf",
       "profile_url": "https://www.eshaanpatel.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP-4.pdf",
       "research_topics": [
@@ -769,7 +588,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/11/JMP_JM.pdf",
       "profile_url": "https://johnzijianma.github.io/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/11/JMP_JM.pdf",
       "research_topics": [
@@ -796,7 +615,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Hanson_November.pdf",
       "profile_url": "https://sites.google.com/view/madeline-hanson?usp=sharing",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Hanson_November.pdf",
       "research_topics": [
@@ -824,7 +643,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
       "profile_url": "https://econ.columbia.edu/e/pablo-de-llanos/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
       "research_topics": [
@@ -851,7 +670,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/pacheco_priced_out.pdf",
       "profile_url": "https://rcpacheco.com",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/pacheco_priced_out.pdf",
       "research_topics": [
@@ -877,7 +696,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Jugulum.pdf",
       "profile_url": "https://www.sanhithajugulum.com/#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Jugulum.pdf",
       "research_topics": [
@@ -905,7 +724,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "profile_url": "https://shizukainoue.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "",
       "abstract_source_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "research_topics": [
@@ -932,7 +751,7 @@
       "paper_url": "https://drive.google.com/file/d/1AJmEFjQ_e4qCzwqdKxvujMzF3pEO7gXr/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/hannahrhodenhiser",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "Quantifies large-scale payments for forest conservation in a general-equilibrium model of household land use. Economy-wide price responses weaken the effectiveness found in small experiments, while alternative targeting can improve both conservation outcomes and distributional effects.",
       "abstract_source_url": "https://drive.google.com/file/d/1AJmEFjQ_e4qCzwqdKxvujMzF3pEO7gXr/view?usp=sharing",
       "research_topics": [
@@ -959,7 +778,7 @@
       "paper_url": "https://gzx0321.github.io/files/The_Macro_Impact_of_the_Debt_Inflation_Channel_on_Investment%20(1).pdf",
       "profile_url": "https://gzx0321.github.io/",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-07",
       "abstract_summary": "Measures how unexpected inflation reduces firms' real debt burdens and stimulates investment. Micro evidence and a heterogeneous-firm model show that this debt-inflation channel can materially strengthen aggregate investment responses, especially when nominal leverage is high.",
       "abstract_source_url": "https://gzx0321.github.io/files/The_Macro_Impact_of_the_Debt_Inflation_Channel_on_Investment%20(1).pdf",
       "research_topics": [
@@ -971,61 +790,6 @@
         "University / research"
       ],
       "placement_destination": "Renmin University of China, School of Economics"
-    },
-    {
-      "id": "6050c8338389",
-      "name": "Yakup Kutsal Koca",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Macroeconomics",
-        "Labor Economics",
-        "Economics of AI and Innovation"
-      ],
-      "paper_title": "AI Automation and Labor Market Outcomes",
-      "paper_url": "https://ykkoca.github.io/files/jmp_YakupKutsal_Koca.pdf",
-      "profile_url": "https://ykkoca.github.io",
-      "source_url": "https://dornsife.usc.edu/econ/doctoral/job-market-candidates/",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Develops a general-equilibrium measure of occupational AI exposure that allows workers to change jobs according to comparative advantage. German administrative data show that reallocation capacity determines who benefits from automation and which workers face earnings losses.",
-      "abstract_source_url": "https://ykkoca.github.io/files/jmp_YakupKutsal_Koca.pdf",
-      "research_topics": [
-        "Labor macro",
-        "Growth and innovation"
-      ],
-      "placement_status": "pending",
-      "placement_types": [
-        "Not announced"
-      ],
-      "placement_destination": ""
-    },
-    {
-      "id": "0c782deaf273",
-      "name": "Zili Yang",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Economic Growth",
-        "Economics of Innovation",
-        "Business Economics"
-      ],
-      "paper_title": "Technology M&A and Knowledge Diffusion",
-      "paper_url": "https://ziligit.github.io/files/jmp_paper.pdf",
-      "profile_url": "https://ziligit.github.io/",
-      "source_url": "https://dornsife.usc.edu/econ/doctoral/job-market-candidates/",
-      "last_verified": "2026-09-07",
-      "abstract_summary": "Uses patent and merger data to estimate how technology acquisitions affect knowledge diffusion. Acquired inventions receive more outside citations, especially within the buyer's industry, while a model evaluates the innovation and antitrust consequences of these spillovers.",
-      "abstract_source_url": "https://ziligit.github.io/files/jmp_paper.pdf",
-      "research_topics": [
-        "Growth and innovation"
-      ],
-      "placement_status": "pending",
-      "placement_types": [
-        "Not announced"
-      ],
-      "placement_destination": ""
     },
     {
       "id": "565a9e581968",

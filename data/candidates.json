@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:01:34+00:00",
+  "generated_at": "2026-12-07T19:07:00+00:00",
   "ranking_period": "October 2026",
   "ranking_sources": {
     "US": "https://ideas.repec.org/top/top.usecondept.html",
@@ -7,21 +7,6 @@
   },
   "departments_monitored": 22,
   "candidates": [
-    {
-      "id": "87a8c2d73818",
-      "name": "Chenchuan Shi",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_title": "Knowledge Generality, Competition and Growth",
-      "paper_url": "https://drive.google.com/file/d/1dhclF5TeHFRA-xLKJ--hxeChm86YZBit/view",
-      "profile_url": "https://www.economics.ox.ac.uk/people/chenchuan-shi",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
     {
       "id": "84501e34d18b",
       "name": "Christopher Hyland",
@@ -37,7 +22,7 @@
       "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6240078",
       "profile_url": "https://chrishyland.github.io/",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "a9ceeee99383",
@@ -52,7 +37,7 @@
       "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "profile_url": "https://sites.google.com/view/diminliu/home",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "a5517d401fa0",
@@ -129,7 +114,7 @@
       "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
       "profile_url": "https://www.economics.ox.ac.uk/job-opportunities",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "fbbd458dd47b",
@@ -148,53 +133,6 @@
       "last_verified": "2026-10-26"
     },
     {
-      "id": "41b936b4b005",
-      "name": "Lukas Boehnert",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "International Macroeconomics",
-        "Economic Growth",
-        "Macroeconomics"
-      ],
-      "paper_title": "The Regional Specialization Trade-off",
-      "paper_url": "https://lukasboehnert.github.io/JMP_LBoehnert.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/lukas-boehnert",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
-    {
-      "id": "6b9640b83174",
-      "name": "Marco Garofalo",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_title": "Greenback? Sustainable Investing and the International Transmission of Monetary Policy",
-      "paper_url": "https://drive.google.com/file/d/1wYNfkmOwt01BJ0yia7U7anDtQGsyH_x_/view?usp=sharing",
-      "profile_url": "https://www.economics.ox.ac.uk/people/marco-garofalo",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
-    {
-      "id": "2926ce41b63c",
-      "name": "Max Marczinek",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_title": "Labour Scarcity and Productivity: Insights from the Last Nordic Plague",
-      "paper_url": "https://maxmarczinek.github.io/mywebsite/JMP_uptodate.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/max-marczinek",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
-    {
       "id": "b6463bd1523e",
       "name": "Rustam Jamilov",
       "institution": "University of Oxford",
@@ -208,21 +146,6 @@
       "profile_url": "https://www.economics.ox.ac.uk/people/rustam-jamilov",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
       "last_verified": "2026-10-26"
-    },
-    {
-      "id": "9d33ad76d598",
-      "name": "Sarah Duffy",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_title": "Climate Change, Adaptation, and Sovereign Risk",
-      "paper_url": "https://sarahwduffy.github.io/JMP.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/sarah-duffy",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
     },
     {
       "id": "9a3c41265863",
@@ -241,38 +164,6 @@
       "last_verified": "2026-10-26"
     },
     {
-      "id": "ef4d0aad8569",
-      "name": "Timothy Hunt",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_title": "Sharing the caring? Dynamic interaction between siblings in the provision of care to parents",
-      "paper_url": "https://timothywhunt.github.io/files/Hunt_Caring_2025.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/timothy-hunt",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
-    {
-      "id": "251387753fc2",
-      "name": "Tobias Kawalec",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_title": "Debt Indexation, Determinacy, and Inflation",
-      "paper_url": "https://tobiaskawalec.com/files/DIDI.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/tobias-kawalec",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates",
-      "last_verified": "2026-09-07"
-    },
-    {
       "id": "05728c21aa67",
       "name": "Fabrizio Ardiles Decker",
       "institution": "University of Nottingham",
@@ -286,7 +177,7 @@
       "paper_url": "https://drive.google.com/file/d/1ph0esAIStN4-XVaJu07DEFrHLmweKewR/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/fabrizio-ardiles/about-me",
       "source_url": "https://www.nottingham.ac.uk/economics/people/job-market-candidates.aspx",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "cc5e51d9c701",
@@ -304,7 +195,7 @@
       "paper_url": "http://abharadwaj.com/papers/Uncertainty, Disagreement and the Idiosyncratic Volatility Puzzle.pdf",
       "profile_url": "http://abharadwaj.com",
       "source_url": "https://econ.berkeley.edu/graduate/placement/job-market-candidates-phd",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "1a9784757681",
@@ -320,7 +211,7 @@
       "paper_url": "https://aauclert.people.stanford.edu/policy",
       "profile_url": "https://aauclert.people.stanford.edu/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "007565b127af",
@@ -336,7 +227,7 @@
       "paper_url": "https://calvinhe.com/uploads/jmp.pdf",
       "profile_url": "https://calvinhe.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "15700ff55d95",
@@ -353,7 +244,7 @@
       "paper_url": "https://www.emmanuellakyeimanu.com/jmp.pdf",
       "profile_url": "https://www.emmanuellakyeimanu.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "ff40ccd0c2a2",
@@ -369,7 +260,7 @@
       "paper_url": "https://ssrn.com/abstract=7644181",
       "profile_url": "https://www.rafaelberriel.com",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "16e4b47ec557",
@@ -385,7 +276,7 @@
       "paper_url": "https://reikolaski.com/drafts/Idea_Rents.pdf",
       "profile_url": "https://reikolaski.com/",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "ef3ad4fcb8ce",
@@ -401,7 +292,7 @@
       "paper_url": "https://drive.google.com/file/d/15HIPLEiWGHyf5vNDy8QJDasAayACy1kp/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/shelbybuckman",
       "source_url": "https://economics.stanford.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "cfa88416c764",
@@ -416,7 +307,7 @@
       "paper_url": "https://jwbchang.github.io/jinwookbchang/JinWookChang_JMP.pdf",
       "profile_url": "https://economics.yale.edu/people/jin-wook-chang",
       "source_url": "https://economics.yale.edu/graduate/job-market-candidates",
-      "last_verified": "2026-11-23"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "5bb57badf8b8",
@@ -432,7 +323,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP-4.pdf",
       "profile_url": "https://www.eshaanpatel.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "69cc5d06d653",
@@ -448,7 +339,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/11/JMP_JM.pdf",
       "profile_url": "https://johnzijianma.github.io/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "ade7dda7dadd",
@@ -464,7 +355,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Hanson_November.pdf",
       "profile_url": "https://sites.google.com/view/madeline-hanson?usp=sharing",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "a1ccef943ffc",
@@ -482,7 +373,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
       "profile_url": "https://econ.columbia.edu/e/pablo-de-llanos/",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "8f0f19a64681",
@@ -498,7 +389,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/pacheco_priced_out.pdf",
       "profile_url": "https://rcpacheco.com",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "601715927764",
@@ -514,7 +405,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/JMP_Jugulum.pdf",
       "profile_url": "https://www.sanhithajugulum.com/#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "2d9baa135e93",
@@ -532,7 +423,7 @@
       "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/Shizuka_Inoue_JMP_2026-11-26.pdf",
       "profile_url": "https://shizukainoue.com#new_tab",
       "source_url": "https://econ.columbia.edu/phd/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "f448b58fb4aa",
@@ -548,7 +439,7 @@
       "paper_url": "https://drive.google.com/file/d/1AJmEFjQ_e4qCzwqdKxvujMzF3pEO7gXr/view?usp=sharing",
       "profile_url": "https://sites.google.com/view/hannahrhodenhiser",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-30"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "f733fd4004ac",
@@ -565,41 +456,7 @@
       "paper_url": "https://gzx0321.github.io/files/The_Macro_Impact_of_the_Debt_Inflation_Channel_on_Investment%20(1).pdf",
       "profile_url": "https://gzx0321.github.io/",
       "source_url": "https://www.bu.edu/econ/job-market-candidates/",
-      "last_verified": "2026-11-30"
-    },
-    {
-      "id": "6050c8338389",
-      "name": "Yakup Kutsal Koca",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Macroeconomics",
-        "Labor Economics",
-        "Economics of AI and Innovation"
-      ],
-      "paper_title": "AI Automation and Labor Market Outcomes",
-      "paper_url": "https://ykkoca.github.io/files/jmp_YakupKutsal_Koca.pdf",
-      "profile_url": "https://ykkoca.github.io",
-      "source_url": "https://dornsife.usc.edu/econ/doctoral/job-market-candidates/",
-      "last_verified": "2026-09-07"
-    },
-    {
-      "id": "0c782deaf273",
-      "name": "Zili Yang",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Economic Growth",
-        "Economics of Innovation",
-        "Business Economics"
-      ],
-      "paper_title": "Technology M&A and Knowledge Diffusion",
-      "paper_url": "https://ziligit.github.io/files/jmp_paper.pdf",
-      "profile_url": "https://ziligit.github.io/",
-      "source_url": "https://dornsife.usc.edu/econ/doctoral/job-market-candidates/",
-      "last_verified": "2026-09-07"
+      "last_verified": "2026-12-07"
     },
     {
       "id": "565a9e581968",

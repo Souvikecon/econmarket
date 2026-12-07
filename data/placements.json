@@ -1,12 +1,13 @@
 {
-  "generated_at": "2026-11-30T19:01:34+00:00",
+  "generated_at": "2026-12-07T19:07:00+00:00",
   "reviewed_at": "2026-06-15",
-  "total_candidates": 47,
-  "confirmed_count": 25,
-  "pending_count": 22,
+  "total_candidates": 38,
+  "confirmed_count": 18,
+  "pending_count": 20,
   "stale_overrides": [
     "Alexander Sawyer",
     "Anders Yding",
+    "Chenchuan Shi",
     "Emily Martell",
     "Giovanni Bonfanti",
     "Hyoseok Kim",
@@ -16,31 +17,19 @@
     "Lidia Smitkova",
     "Linchuan Xu",
     "Luigi Falasconi",
+    "Lukas Boehnert",
     "Marcelo Sena",
+    "Marco Garofalo",
     "Marta Guasch Rusiñol",
+    "Max Marczinek",
     "Mohamad Adhami",
+    "Sarah Duffy",
     "Sitong Ding",
-    "Stephan Hobler"
+    "Stephan Hobler",
+    "Timothy Hunt",
+    "Tobias Kawalec"
   ],
   "placements": [
-    {
-      "candidate_id": "87a8c2d73818",
-      "name": "Chenchuan Shi",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_url": "https://drive.google.com/file/d/1dhclF5TeHFRA-xLKJ--hxeChm86YZBit/view",
-      "profile_url": "https://www.economics.ox.ac.uk/people/chenchuan-shi",
-      "status": "confirmed",
-      "destination": "Stockholm School of Economics",
-      "position": "Assistant Professor",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
     {
       "candidate_id": "84501e34d18b",
       "name": "Christopher Hyland",
@@ -191,62 +180,6 @@
       "source_label": ""
     },
     {
-      "candidate_id": "41b936b4b005",
-      "name": "Lukas Boehnert",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "International Macroeconomics",
-        "Economic Growth",
-        "Macroeconomics"
-      ],
-      "paper_url": "https://lukasboehnert.github.io/JMP_LBoehnert.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/lukas-boehnert",
-      "status": "confirmed",
-      "destination": "Bank of Portugal",
-      "position": "Research Economist",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
-      "candidate_id": "6b9640b83174",
-      "name": "Marco Garofalo",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_url": "https://drive.google.com/file/d/1wYNfkmOwt01BJ0yia7U7anDtQGsyH_x_/view?usp=sharing",
-      "profile_url": "https://www.economics.ox.ac.uk/people/marco-garofalo",
-      "status": "confirmed",
-      "destination": "Maastricht University",
-      "position": "Assistant Professor of Finance",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
-      "candidate_id": "2926ce41b63c",
-      "name": "Max Marczinek",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics"
-      ],
-      "paper_url": "https://maxmarczinek.github.io/mywebsite/JMP_uptodate.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/max-marczinek",
-      "status": "confirmed",
-      "destination": "University of Oslo",
-      "position": "Tenure-track Assistant Professor of Economics",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
       "candidate_id": "b6463bd1523e",
       "name": "Rustam Jamilov",
       "institution": "University of Oxford",
@@ -265,24 +198,6 @@
       "source_label": ""
     },
     {
-      "candidate_id": "9d33ad76d598",
-      "name": "Sarah Duffy",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Macroeconomics"
-      ],
-      "paper_url": "https://sarahwduffy.github.io/JMP.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/sarah-duffy",
-      "status": "confirmed",
-      "destination": "European Central Bank",
-      "position": "Senior Economist",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
       "candidate_id": "9a3c41265863",
       "name": "Shaheen Naseer",
       "institution": "University of Oxford",
@@ -297,44 +212,6 @@
       "status": "confirmed",
       "destination": "Bilkent University, Department of Economics",
       "position": "Tenure-track Assistant Professor",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
-      "candidate_id": "ef4d0aad8569",
-      "name": "Timothy Hunt",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_url": "https://timothywhunt.github.io/files/Hunt_Caring_2025.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/timothy-hunt",
-      "status": "confirmed",
-      "destination": "Banco de España",
-      "position": "Senior Research Economist",
-      "timing": "2026 placement",
-      "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
-      "source_label": "Oxford placement record"
-    },
-    {
-      "candidate_id": "251387753fc2",
-      "name": "Tobias Kawalec",
-      "institution": "University of Oxford",
-      "country": "UK",
-      "rank": 2,
-      "fields": [
-        "Monetary Economics",
-        "Macroeconomics"
-      ],
-      "paper_url": "https://tobiaskawalec.com/files/DIDI.pdf",
-      "profile_url": "https://www.economics.ox.ac.uk/people/tobias-kawalec",
-      "status": "confirmed",
-      "destination": "University of Vienna, Department of Economics",
-      "position": "Assistant Professor in Macroeconomics",
       "timing": "2026 placement",
       "source_url": "https://www.economics.ox.ac.uk/job-market-candidates/job-placements",
       "source_label": "Oxford placement record"
@@ -687,46 +564,6 @@
       "timing": "Starts Fall 2026",
       "source_url": "https://gzx0321.github.io/",
       "source_label": "Candidate website"
-    },
-    {
-      "candidate_id": "6050c8338389",
-      "name": "Yakup Kutsal Koca",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Macroeconomics",
-        "Labor Economics",
-        "Economics of AI and Innovation"
-      ],
-      "paper_url": "https://ykkoca.github.io/files/jmp_YakupKutsal_Koca.pdf",
-      "profile_url": "https://ykkoca.github.io",
-      "status": "pending",
-      "destination": "",
-      "position": "",
-      "timing": "",
-      "source_url": "",
-      "source_label": ""
-    },
-    {
-      "candidate_id": "0c782deaf273",
-      "name": "Zili Yang",
-      "institution": "University of Southern California",
-      "country": "US",
-      "rank": 17,
-      "fields": [
-        "Economic Growth",
-        "Economics of Innovation",
-        "Business Economics"
-      ],
-      "paper_url": "https://ziligit.github.io/files/jmp_paper.pdf",
-      "profile_url": "https://ziligit.github.io/",
-      "status": "pending",
-      "destination": "",
-      "position": "",
-      "timing": "",
-      "source_url": "",
-      "source_label": ""
     },
     {
       "candidate_id": "565a9e581968",
