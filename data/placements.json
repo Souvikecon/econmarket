@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T19:07:00+00:00",
+  "generated_at": "2026-12-15T01:26:29+00:00",
   "reviewed_at": "2026-06-15",
-  "total_candidates": 38,
+  "total_candidates": 40,
   "confirmed_count": 18,
-  "pending_count": 20,
+  "pending_count": 22,
   "stale_overrides": [
     "Alexander Sawyer",
     "Anders Yding",
@@ -59,7 +59,7 @@
       "fields": [
         "Macroeconomics"
       ],
-      "paper_url": "https://weblearn.ox.ac.uk/portal/site/:socsci:econ",
+      "paper_url": "https://drive.google.com/file/d/1MnV8kSN3r-F_my3Rwec2LkPxzUw-El07/view",
       "profile_url": "https://sites.google.com/view/diminliu/home",
       "status": "pending",
       "destination": "",
@@ -172,6 +172,44 @@
       ],
       "paper_url": "https://www.dropbox.com/scl/fi/44ugmgp1h984asu68jneh/JMP_Draft_KN.pdf?rlkey=zqliqeehhri1wdg7npign451y&e=1&st=mv1xoq6n&dl=0",
       "profile_url": "https://www.economics.ox.ac.uk/people/karthik-abhiramapuram-sridhar",
+      "status": "pending",
+      "destination": "",
+      "position": "",
+      "timing": "",
+      "source_url": "",
+      "source_label": ""
+    },
+    {
+      "candidate_id": "354fa793c712",
+      "name": "Oxford Elevate alumni",
+      "institution": "University of Oxford",
+      "country": "UK",
+      "rank": 2,
+      "fields": [
+        "International Macroeconomics",
+        "Macro-Finance",
+        "Macroeconomics"
+      ],
+      "paper_url": "https://presidente-carlos.github.io/files/working_papers/adaptive_clusters.pdf",
+      "profile_url": "https://www.economics.ox.ac.uk/oxford-elevate-alumni",
+      "status": "pending",
+      "destination": "",
+      "position": "",
+      "timing": "",
+      "source_url": "",
+      "source_label": ""
+    },
+    {
+      "candidate_id": "b9407c67a548",
+      "name": "Pension Design and Household Composition",
+      "institution": "University of Oxford",
+      "country": "UK",
+      "rank": 2,
+      "fields": [
+        "Macroeconomics"
+      ],
+      "paper_url": "https://ameliemennerich.com/files/State_pensions_and_couples_j4pz9rys.pdf",
+      "profile_url": "https://ameliemennerich.com/files/State_pensions_and_couples_j4pz9rys.pdf",
       "status": "pending",
       "destination": "",
       "position": "",
@@ -324,7 +362,7 @@
         "Finance",
         "Macroeconomics"
       ],
-      "paper_url": "https://ssrn.com/abstract=7644181",
+      "paper_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7644181",
       "profile_url": "https://www.rafaelberriel.com",
       "status": "pending",
       "destination": "",
@@ -458,7 +496,7 @@
         "Monetary Economics",
         "Finance .et_pb_text"
       ],
-      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/DeLlanos_JMP-1.pdf",
+      "paper_url": "https://econ.columbia.edu/wp-content/uploads/sites/18/2026/09/segmentation_MP-14.pdf",
       "profile_url": "https://econ.columbia.edu/e/pablo-de-llanos/",
       "status": "pending",
       "destination": "",
